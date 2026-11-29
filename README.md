@@ -13,3 +13,5 @@ python calculator.py
 ```
 
 Type expressions like `5 + 3`, `10 / 4`, and `quit` to exit.
+
+Last updated from a second clone to demonstrate git pull.
