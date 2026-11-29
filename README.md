@@ -4,7 +4,7 @@ A small project created to demonstrate Git and GitHub workflows: branching, comm
 
 ## About
 
-A simple command-line calculator written in Python.
+A command-line calculator with persistent calculation history.
 
 ## Usage
 
