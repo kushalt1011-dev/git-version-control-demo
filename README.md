@@ -4,7 +4,7 @@ A small project created to demonstrate Git and GitHub workflows: branching, comm
 
 ## About
 
-A scientific command-line calculator with advanced math functions.
+A scientific command-line calculator with advanced math functions and persistent calculation history.
 
 ## Usage
 

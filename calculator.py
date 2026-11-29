@@ -32,6 +32,9 @@ OPERATIONS = {
 }
 
 
+HISTORY = []
+
+
 def calculate(expression):
     """Evaluate a simple 'a op b' expression string."""
     parts = expression.split()
@@ -46,8 +49,8 @@ def calculate(expression):
 
 
 def main():
-    print("Scientific Calculator")
-    print("Enter expressions like: 5 + 3 or 2 ** 8   (type 'quit' to exit)")
+    print("Scientific Calculator with History")
+    print("Enter expressions like: 5 + 3, 2 ** 8, or 'history'   (type 'quit' to exit)")
     while True:
         try:
             expr = input("> ").strip()
@@ -56,8 +59,13 @@ def main():
             break
         if expr.lower() in {"quit", "exit"}:
             break
+        if expr.lower() == "history":
+            for entry in HISTORY:
+                print(f"  {entry}")
+            continue
         try:
             result = calculate(expr)
+            HISTORY.append(f"{expr} = {result:g}")
             print(f"= {result:g}")
         except ValueError as exc:
             print(f"Error: {exc}")
