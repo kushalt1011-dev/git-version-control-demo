@@ -19,11 +19,16 @@ def divide(a, b):
     return a / b
 
 
+def power(a, b):
+    return a ** b
+
+
 OPERATIONS = {
     "+": add,
     "-": subtract,
     "*": multiply,
     "/": divide,
+    "**": power,
 }
 
 
@@ -41,8 +46,8 @@ def calculate(expression):
 
 
 def main():
-    print("Simple Calculator")
-    print("Enter expressions like: 5 + 3   (type 'quit' to exit)")
+    print("Scientific Calculator")
+    print("Enter expressions like: 5 + 3 or 2 ** 8   (type 'quit' to exit)")
     while True:
         try:
             expr = input("> ").strip()
